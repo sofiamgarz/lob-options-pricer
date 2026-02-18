@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.dylib
+*.so
+test_c_core
+.pytest_cache/
+.ruff_cache/
+.DS_Store

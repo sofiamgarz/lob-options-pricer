@@ -1,0 +1,16 @@
+[project]
+name = "lob-options-pricer"
+version = "1.0.0"
+description = "C11 price-time priority Limit Order Book and Options Pricing Engine with Python ctypes bindings."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["python"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
